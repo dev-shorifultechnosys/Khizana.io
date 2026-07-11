@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Khizana Premium SaaS Landing Page V5
+    Build type: Clean HTML + CSS + Vanilla JavaScript
+    Focus: premium product experience, live workflow customizer, GCC trust, responsive retina-ready CSS/SVG visuals
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Khizana turns site measurements into 3D wardrobe designs, quotations, client proposals, and approvals for UAE and GCC workshops." />
+  <title>Khizana | Premium Smart Wardrobe Design Platform</title>
+
+  <!-- Fonts: premium serif for headlines + modern SaaS sans for interface copy. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative global background. Kept subtle to avoid a noisy template feel. -->
+  <div class="page-aura" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" data-elevate>
+    <a class="brand" href="#top" aria-label="Khizana home">
+      <img src="assets/khizana-logo.svg" alt="Khizana" width="168" height="40" />
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#workflow">Workflow</a>
+      <a href="#smart-workflow">Smart Workflow</a>
+      <a href="#product">Product</a>
+      <a href="#handoff">Workshop Docs</a>
+      <a href="#trust">GCC</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="ghost-link" href="#demo">See workflow</a>
+      <a class="btn btn-sm btn-gold" href="#access">Get Early Access</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: bigger product montage, clear SaaS positioning, less broken headline. -->
+    <section class="hero section-padding">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Premium smart wardrobe workflow</div>
+          <h1>Design wardrobes & win client approvals in minutes.</h1>
+          <p class="hero-subtitle">Khizana turns measurements into 3D designs, material options, quotations, and approval-ready proposals for UAE & GCC workshops.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold btn-lg" href="#access">Get Early Access</a>
+            <a class="btn btn-soft btn-lg" href="#workflow">View Product Story</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Khizana value metrics">
+            <div>
+              <strong>80%</strong>
+              <span>less manual work</span>
+            </div>
+            <div>
+              <strong>4-step</strong>
+              <span>approval workflow</span>
+            </div>
+            <div>
+              <strong>3D</strong>
+              <span>proposals to share</span>
+            </div>
+            <div>
+              <strong>Live</strong>
+              <span>approval link</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Retina-ready product montage made with HTML/CSS, so it stays sharp on high DPI screens. -->
+        <div class="hero-product reveal delay-1" aria-label="Khizana product interface preview">
+          <div class="product-glow"></div>
+
+          <!-- Main desktop application screen. -->
+          <div class="app-window main-dashboard tilt-card">
+            <div class="window-top">
+              <div class="traffic"><i></i><i></i><i></i></div>
+              <span>Khizana Studio</span>
+              <button>Share proposal</button>
+            </div>
+            <div class="studio-body">
+              <aside class="studio-sidebar">
+                <b>K</b>
+                <span></span><span></span><span></span><span></span>
+              </aside>
+              <div class="studio-canvas">
+                <div class="measurement-tag tag-a">320 cm</div>
+                <div class="measurement-tag tag-b">240 cm</div>
+                <div class="wardrobe-3d wardrobe-large">
+                  <div class="wardrobe-panel p1"></div>
+                  <div class="wardrobe-panel p2"></div>
+                  <div class="wardrobe-panel p3"></div>
+                  <div class="wardrobe-panel p4"></div>
+                  <div class="drawer d1"></div>
+                  <div class="drawer d2"></div>
+                  <div class="drawer d3"></div>
+                </div>
+              </div>
+              <aside class="studio-panel">
+                <div class="panel-label">AI Proposal</div>
+                <h4>Al Noor Villa</h4>
+                <div class="mini-row"><span>Material</span><b>Walnut</b></div>
+                <div class="mini-row"><span>Total</span><b>AED 10,820</b></div>
+                <div class="color-swatches">
+                  <i></i><i></i><i></i><i></i>
+                </div>
+                <button>Approve ready</button>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Mobile measurement capture preview. -->
+          <div class="phone-frame floating-phone" data-float>
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <div class="scan-room">
+                <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+                <b>Capture wall</b>
+                <small>Room dimensions detected</small>
+              </div>
+              <div class="phone-pill">Measurement saved</div>
+            </div>
+          </div>
+
+          <!-- Floating client approval card. -->
+          <div class="approval-card float-card" data-float>
+            <span class="status-dot"></span>
+            <p>Client approved</p>
+            <strong>AED 10,820</strong>
+            <small>WhatsApp link opened</small>
+          </div>
+
+          <!-- Workshop handoff card makes the hero communicate production-readiness. -->
+          <div class="hero-doc-card float-card" data-float>
+            <div class="doc-icon">PDF</div>
+            <div>
+              <p>Workshop pack</p>
+              <strong>Cut list + material sheet</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container logo-strip reveal delay-2" aria-label="Workflow features">
+        <span>Measure</span>
+        <i></i>
+        <span>Generate</span>
+        <i></i>
+        <span>Customize</span>
+        <i></i>
+        <span>Quote</span>
+        <i></i>
+        <span>Approve</span>
+      </div>
+    </section>
+
+    <!-- Workflow story: stronger match to client reference with clear cards and connected arrows. -->
+    <section class="workflow section-padding" id="workflow">
+      <div class="container narrow center reveal">
+        <div class="eyebrow center"><span></span> Product workflow story</div>
+        <h2>One approved workflow from measurement to workshop.</h2>
+        <p>Instead of scattered sketches, waiting, revisions, and WhatsApp messages, Khizana guides every project through one visual approval journey.</p>
+      </div>
+
+      <div class="container workflow-board reveal delay-1" id="demo">
+        <!-- Animated SVG connector drawn behind cards. -->
+        <svg class="workflow-lines" viewBox="0 0 1200 520" aria-hidden="true" preserveAspectRatio="none">
+          <path class="flow-path" d="M220 148 C370 80, 470 80, 590 150 S820 215, 980 125" />
+          <path class="flow-path secondary" d="M220 380 C390 455, 525 450, 635 375 S815 300, 980 385" />
+          <path class="flow-path" d="M600 164 C560 248, 570 282, 600 354" />
+        </svg>
+
+        <article class="flow-card hero-flow-card">
+          <div class="flow-number">01</div>
+          <div class="mini-browser">
+            <div class="mini-top"><i></i><i></i><i></i><span>Project dashboard</span></div>
+            <div class="mini-dashboard-layout">
+              <h3>Design wardrobes. Win clients in minutes.</h3>
+              <div class="tiny-screen">
+                <div class="tiny-wardrobe"></div>
+              </div>
+              <button>Start designing</button>
+            </div>
+          </div>
+          <h4>Hero section</h4>
+          <p>Instantly communicate the product promise with a clear SaaS dashboard preview.</p>
+        </article>
+
+        <article class="flow-card phone-flow-card">
+          <div class="flow-number">02</div>
+          <div class="phone-frame small-phone">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <div class="scan-room compact">
+                <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+                <b>Capture room</b>
+                <small>Dimensions ready</small>
+              </div>
+            </div>
+          </div>
+          <h4>Measure</h4>
+          <p>Capture client requirements and room dimensions from site visits.</p>
+        </article>
+
+        <article class="flow-card generate-flow-card">
+          <div class="flow-number">03</div>
+          <div class="generate-screen">
+            <div class="wardrobe-3d wardrobe-small">
+              <div class="wardrobe-panel p1"></div><div class="wardrobe-panel p2"></div><div class="wardrobe-panel p3"></div><div class="wardrobe-panel p4"></div>
+              <div class="drawer d1"></div><div class="drawer d2"></div>
+            </div>
+            <div class="progress-line"><span></span></div>
+            <small>Processing smart layout</small>
+          </div>
+          <h4>Generate</h4>
+          <p>Instantly create clean wardrobe layouts, interiors, and 3D previews.</p>
+        </article>
+
+        <article class="flow-card customize-flow-card">
+          <div class="flow-number">04</div>
+          <div class="customize-screen">
+            <div class="left-rail"><i></i><i></i><i></i><i></i></div>
+            <div class="wardrobe-3d wardrobe-medium">
+              <div class="wardrobe-panel p1"></div><div class="wardrobe-panel p2"></div><div class="wardrobe-panel p3"></div><div class="wardrobe-panel p4"></div>
+              <div class="drawer d1"></div><div class="drawer d2"></div>
+            </div>
+            <div class="material-panel">
+              <b>Materials</b>
+              <div><i></i><i></i><i></i></div>
+              <b>Colours</b>
+              <div><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <h4>Customize</h4>
+          <p>Refine interiors, drawers, doors, colours, materials, and finishes.</p>
+        </article>
+
+        <article class="flow-card approve-flow-card">
+          <div class="flow-number">05</div>
+          <div class="proposal-screen">
+            <div class="proposal-preview"><div class="tiny-wardrobe"></div></div>
+            <div class="proposal-copy">
+              <h5>Client proposal</h5>
+              <div><span>Quotation</span><b>AED 10,820</b></div>
+              <div><span>Materials</span><b>Walnut</b></div>
+              <div><span>Drawers</span><b>6</b></div>
+              <button>Approve design</button>
+            </div>
+            <div class="whatsapp-badge">WhatsApp</div>
+          </div>
+          <h4>Present & Approve</h4>
+          <p>Send professional proposals and track approvals from one clean link.</p>
+        </article>
+      </div>
+    </section>
+
+
+
+    <!-- Smart Workflow: live product-style customizer.
+         This section gives visitors a hands-on feel of Khizana instead of only showing static screenshots.
+         Every control below is powered by Vanilla JavaScript in script.js. -->
+    <section class="smart-workflow section-padding" id="smart-workflow">
+      <div class="container smart-heading reveal">
+        <div>
+          <div class="eyebrow"><span></span> Live smart workflow</div>
+          <h2>Let clients customize the wardrobe before you send the proposal.</h2>
+        </div>
+        <p>Change layout, doors, materials, colours, interiors, and measurements live. Khizana updates the 3D preview, quotation, and approval-ready proposal instantly.</p>
+      </div>
+
+      <div class="container smart-builder reveal delay-1" aria-label="Interactive wardrobe workflow customizer">
+        <!-- Left: live wardrobe and proposal preview -->
+        <div class="builder-preview tilt-card">
+          <div class="builder-topbar">
+            <div>
+              <span class="live-dot"></span>
+              <strong>Khizana Live Studio</strong>
+            </div>
+            <button type="button" class="mini-gold">Proposal ready</button>
+          </div>
+
+          <div class="live-stage">
+            <div class="measurement-chip chip-width"><span data-live-width>320</span> cm width</div>
+            <div class="measurement-chip chip-height"><span data-live-height>260</span> cm height</div>
+            <div class="measurement-chip chip-depth"><span data-live-depth>60</span> cm depth</div>
+
+            <!-- The wardrobe uses CSS variables so JS can change colour/material/layout instantly. -->
+            <div class="live-wardrobe" data-live-wardrobe data-layout="3-door" data-door="sliding" data-material="walnut" data-color="champagne">
+              <div class="live-compartment c-a"><span></span></div>
+              <div class="live-compartment c-b"><span></span></div>
+              <div class="live-compartment c-c"><span></span></div>
+              <div class="live-drawer drawer-a"></div>
+              <div class="live-drawer drawer-b"></div>
+              <div class="live-drawer drawer-c"></div>
+              <div class="live-door-line l-a"></div>
+              <div class="live-door-line l-b"></div>
+              <div class="live-handle h-a"></div>
+              <div class="live-handle h-b"></div>
+              <div class="live-handle h-c"></div>
+            </div>
+          </div>
+
+          <div class="live-summary">
+            <article>
+              <span>Layout</span>
+              <strong data-summary-layout>3-door sliding</strong>
+            </article>
+            <article>
+              <span>Finish</span>
+              <strong data-summary-finish>Walnut + Champagne</strong>
+            </article>
+            <article>
+              <span>Colour</span>
+              <strong data-summary-colour>Champagne Beige</strong>
+            </article>
+            <article>
+              <span>Quotation</span>
+              <strong data-live-price>AED 10,820</strong>
+            </article>
+          </div>
+        </div>
+
+        <!-- Right: controls that a workshop/client can change live. -->
+        <aside class="builder-controls">
+          <div class="control-card active">
+            <div class="control-head">
+              <span>01</span>
+              <h3>Measurements</h3>
+            </div>
+            <div class="range-group">
+              <label for="widthRange">Width <b><span data-width-label>320</span> cm</b></label>
+              <input id="widthRange" type="range" min="220" max="460" value="320" step="10" data-range="width" />
+            </div>
+            <div class="range-group">
+              <label for="heightRange">Height <b><span data-height-label>260</span> cm</b></label>
+              <input id="heightRange" type="range" min="210" max="320" value="260" step="10" data-range="height" />
+            </div>
+            <div class="range-group">
+              <label for="depthRange">Depth <b><span data-depth-label>60</span> cm</b></label>
+              <input id="depthRange" type="range" min="45" max="80" value="60" step="5" data-range="depth" />
+            </div>
+          </div>
+
+          <div class="control-card">
+            <div class="control-head">
+              <span>02</span>
+              <h3>Layout & doors</h3>
+            </div>
+            <div class="segmented" role="group" aria-label="Choose wardrobe layout">
+              <button type="button" class="active" data-layout-choice="3-door" data-price-add="0">3-door</button>
+              <button type="button" data-layout-choice="4-door" data-price-add="900">4-door</button>
+              <button type="button" data-layout-choice="walk-in" data-price-add="2200">Walk-in</button>
+            </div>
+            <div class="segmented" role="group" aria-label="Choose door style">
+              <button type="button" class="active" data-door-choice="sliding" data-price-add="0">Sliding</button>
+              <button type="button" data-door-choice="hinged" data-price-add="450">Hinged</button>
+              <button type="button" data-door-choice="glass" data-price-add="1250">Glass</button>
+            </div>
+          </div>
+
+          <div class="control-card">
+            <div class="control-head">
+              <span>03</span>
+              <h3>Materials & colour</h3>
+            </div>
+            <div class="material-picker" role="group" aria-label="Choose material finish">
+              <button type="button" class="material-dot active" data-material-choice="walnut" data-finish="Walnut + Champagne" data-price-add="0"><span></span>Walnut</button>
+              <button type="button" class="material-dot" data-material-choice="oak" data-finish="Oak + Sand" data-price-add="350"><span></span>Oak</button>
+              <button type="button" class="material-dot" data-material-choice="ivory" data-finish="Ivory Matte" data-price-add="250"><span></span>Ivory</button>
+              <button type="button" class="material-dot" data-material-choice="charcoal" data-finish="Charcoal + Gold" data-price-add="650"><span></span>Charcoal</button>
+            </div>
+            <div class="picker-label">Live colour palette</div>
+            <div class="color-palette" role="group" aria-label="Choose live wardrobe colour palette">
+              <button type="button" class="color-swatch active" data-color-choice="champagne" data-colour-label="Champagne Beige" data-price-add="0" aria-label="Champagne Beige"><span></span><em>Champagne</em></button>
+              <button type="button" class="color-swatch" data-color-choice="sand" data-colour-label="Desert Sand" data-price-add="90" aria-label="Desert Sand"><span></span><em>Sand</em></button>
+              <button type="button" class="color-swatch" data-color-choice="pearl" data-colour-label="Pearl White" data-price-add="140" aria-label="Pearl White"><span></span><em>Pearl</em></button>
+              <button type="button" class="color-swatch" data-color-choice="cashmere" data-colour-label="Cashmere Cream" data-price-add="120" aria-label="Cashmere Cream"><span></span><em>Cashmere</em></button>
+              <button type="button" class="color-swatch" data-color-choice="sage" data-colour-label="Sage Grey" data-price-add="180" aria-label="Sage Grey"><span></span><em>Sage</em></button>
+              <button type="button" class="color-swatch" data-color-choice="greige" data-colour-label="Warm Greige" data-price-add="160" aria-label="Warm Greige"><span></span><em>Greige</em></button>
+              <button type="button" class="color-swatch" data-color-choice="oak-honey" data-colour-label="Oak Honey" data-price-add="220" aria-label="Oak Honey"><span></span><em>Oak</em></button>
+              <button type="button" class="color-swatch" data-color-choice="walnut-brown" data-colour-label="Walnut Brown" data-price-add="260" aria-label="Walnut Brown"><span></span><em>Walnut</em></button>
+              <button type="button" class="color-swatch" data-color-choice="terracotta" data-colour-label="Terracotta Clay" data-price-add="240" aria-label="Terracotta Clay"><span></span><em>Clay</em></button>
+              <button type="button" class="color-swatch" data-color-choice="olive" data-colour-label="Olive Taupe" data-price-add="210" aria-label="Olive Taupe"><span></span><em>Olive</em></button>
+              <button type="button" class="color-swatch" data-color-choice="graphite" data-colour-label="Graphite Grey" data-price-add="360" aria-label="Graphite Grey"><span></span><em>Graphite</em></button>
+              <button type="button" class="color-swatch" data-color-choice="midnight" data-colour-label="Midnight Black" data-price-add="420" aria-label="Midnight Black"><span></span><em>Midnight</em></button>
+            </div>
+          </div>
+
+          <div class="control-card proposal-mini-card">
+            <div class="control-head">
+              <span>04</span>
+              <h3>Proposal</h3>
+            </div>
+            <div class="proposal-mini-row"><span>Client</span><b>Al Noor Villa</b></div>
+            <div class="proposal-mini-row"><span>Design status</span><b class="green-text">Ready to approve</b></div>
+            <div class="proposal-mini-row"><span>Share method</span><b>WhatsApp link</b></div>
+            <div class="proposal-mini-row"><span>Workshop pack</span><b>Auto-ready</b></div>
+            <div class="proposal-mini-row"><span>Total estimate</span><b data-panel-price>AED 10,820</b></div>
+            <div class="proposal-actions">
+              <a class="btn btn-gold" href="#access">Send proposal</a>
+              <a class="btn btn-whatsapp" href="https://wa.me/971000000000?text=Hi%20Khizana%2C%20I%20want%20to%20see%20the%20smart%20wardrobe%20workflow." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Product sections: visible software moments, not generic placeholders. -->
+    <section class="product-story section-padding" id="product">
+      <div class="container story-row story-measure reveal">
+        <div class="story-copy">
+          <div class="eyebrow"><span></span> Measurement capture</div>
+          <h2>Guide every client from site measurement to approval.</h2>
+          <p>Keep site dimensions, client notes, wardrobe zones, and approval status together before the design work even begins.</p>
+          <ul class="check-list">
+            <li>Save wall width, height, depth, and niche notes</li>
+            <li>Attach room references and client preferences</li>
+            <li>Move the project into generate mode instantly</li>
+          </ul>
+        </div>
+        <div class="story-visual measure-visual tilt-card">
+          <div class="phone-frame large-phone">
+            <div class="phone-camera"></div>
+            <div class="phone-screen">
+              <div class="scan-room">
+                <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+                <b>Wardrobe wall</b>
+                <small>320 cm x 260 cm</small>
+              </div>
+              <div class="phone-form">
+                <span>Client: Al Noor Villa</span>
+                <span>Room: Master bedroom</span>
+                <button>Generate design</button>
+              </div>
+            </div>
+          </div>
+          <div class="measure-note note-one">Width 320 cm</div>
+          <div class="measure-note note-two">Depth 62 cm</div>
+        </div>
+      </div>
+
+      <div class="container story-row reverse reveal">
+        <div class="story-copy">
+          <div class="eyebrow"><span></span> Smart generation</div>
+          <h2>Complete wardrobe designs in seconds.</h2>
+          <p>Turn approved measurements into professional wardrobe layouts with a clean, visual interface your team can understand.</p>
+          <ul class="check-list">
+            <li>Generate interiors, partitions, drawers, and shelves</li>
+            <li>Show 3D preview instead of explaining sketches</li>
+            <li>Keep client revision history attached to the project</li>
+          </ul>
+        </div>
+        <div class="story-visual generation-visual tilt-card">
+          <div class="large-visual-card">
+            <div class="visual-top"><span>AI generated wardrobe</span><button>Ready</button></div>
+            <div class="wardrobe-3d cinematic-wardrobe">
+              <div class="wardrobe-panel p1"></div>
+              <div class="wardrobe-panel p2"></div>
+              <div class="wardrobe-panel p3"></div>
+              <div class="wardrobe-panel p4"></div>
+              <div class="drawer d1"></div>
+              <div class="drawer d2"></div>
+              <div class="drawer d3"></div>
+              <div class="drawer d4"></div>
+            </div>
+            <div class="progress-line wide"><span></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container split-showcase reveal">
+        <div class="showcase-card customization-card">
+          <div class="eyebrow"><span></span> Customize</div>
+          <h3>Clients approve what they can see.</h3>
+          <p>Switch doors, interiors, colours, and finishes in a visual interface before sending the proposal.</p>
+          <div class="customize-screen large">
+            <div class="left-rail"><i></i><i></i><i></i><i></i></div>
+            <div class="wardrobe-3d wardrobe-medium"><div class="wardrobe-panel p1"></div><div class="wardrobe-panel p2"></div><div class="wardrobe-panel p3"></div><div class="wardrobe-panel p4"></div><div class="drawer d1"></div><div class="drawer d2"></div></div>
+            <div class="material-panel"><b>Finish</b><div><i></i><i></i><i></i></div><b>Door style</b><div><i></i><i></i><i></i></div></div>
+          </div>
+        </div>
+        <div class="showcase-card proposal-card-large">
+          <div class="eyebrow"><span></span> Proposal builder</div>
+          <h3>A professional proposal, one tap away.</h3>
+          <p>Generate a client-ready proposal with 3D views, material details, quotation, and approval button.</p>
+          <div class="proposal-screen large-proposal">
+            <div class="proposal-preview"><div class="tiny-wardrobe"></div></div>
+            <div class="proposal-copy">
+              <h5>Al Noor Villa</h5>
+              <div><span>Wardrobe</span><b>AED 6,700</b></div>
+              <div><span>Accessories</span><b>AED 1,820</b></div>
+              <div><span>Installation</span><b>AED 2,300</b></div>
+              <button>Approve & share</button>
+            </div>
+            <div class="whatsapp-badge">WhatsApp-ready</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshop document handoff: completes the story from client approval to production. -->
+    <section class="handoff section-padding" id="handoff">
+      <div class="container handoff-grid reveal">
+        <div class="handoff-copy">
+          <div class="eyebrow"><span></span> Workshop handoff</div>
+          <h2>From approved proposal to workshop documents.</h2>
+          <p>Once the client approves, Khizana keeps the project moving with clear material, quotation, and production handoff details your team can follow.</p>
+          <ul class="check-list">
+            <li>Client-approved design and quotation history</li>
+            <li>Material, colour, accessory, and finish summary</li>
+            <li>Workshop-ready notes for production and installation</li>
+          </ul>
+        </div>
+        <div class="handoff-board tilt-card" aria-label="Workshop document preview">
+          <div class="doc-window">
+            <div class="doc-top"><span></span><span></span><span></span><b>Khizana Workshop Pack</b></div>
+            <div class="doc-body">
+              <aside class="doc-tabs">
+                <i></i><i></i><i></i><i></i>
+              </aside>
+              <main class="doc-main">
+                <div class="doc-hero-row">
+                  <div class="tiny-wardrobe document-wardrobe"></div>
+                  <div class="doc-summary-box">
+                    <b>Al Noor Villa</b>
+                    <span>Approved proposal</span>
+                    <strong>AED 10,820</strong>
+                  </div>
+                </div>
+                <div class="document-table">
+                  <div><span>Walnut laminate</span><b>18 boards</b></div>
+                  <div><span>Champagne handles</span><b>12 pcs</b></div>
+                  <div><span>Soft close drawers</span><b>6 sets</b></div>
+                  <div><span>Installation notes</span><b>Ready</b></div>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits section-padding">
+      <div class="container narrow center reveal">
+        <div class="eyebrow center"><span></span> Business impact</div>
+        <h2>This makes your business easier.</h2>
+        <p>Khizana removes the slow handoffs between site visits, design revisions, client conversations, and workshop preparation.</p>
+      </div>
+      <div class="container benefit-grid reveal delay-1">
+        <article>
+          <div class="icon-shell">01</div>
+          <h3>Live customization</h3>
+          <p>Let clients change measurements, layout, doors, colours, and finishes before approval.</p>
+        </article>
+        <article>
+          <div class="icon-shell">02</div>
+          <h3>Instant 3D designs</h3>
+          <p>Move from measurement to professional wardrobe previews without waiting days.</p>
+        </article>
+        <article>
+          <div class="icon-shell">03</div>
+          <h3>Automatic quotations</h3>
+          <p>Update pricing as materials, layouts, and accessories change in the workflow.</p>
+        </article>
+        <article>
+          <div class="icon-shell">04</div>
+          <h3>WhatsApp approval</h3>
+          <p>Share one clean proposal link where GCC client conversations already happen.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dark premium conversion band -->
+    <section class="dark-band section-padding">
+      <div class="container narrow center reveal">
+        <div class="eyebrow center gold"><span></span> The better way</div>
+        <h2>More designs. More approvals. Less manual work.</h2>
+      </div>
+      <div class="container dark-grid reveal delay-1">
+        <div><b>01</b><span>Consultative showroom experience</span></div>
+        <div><b>02</b><span>Reduced waiting between sales and design</span></div>
+        <div><b>03</b><span>Less client confusion during revisions</span></div>
+        <div><b>04</b><span>More professional proposals in minutes</span></div>
+      </div>
+    </section>
+
+    <!-- Trust / GCC -->
+    <section class="trust section-padding" id="trust">
+      <div class="container narrow center reveal">
+        <div class="eyebrow center"><span></span> Built for the region</div>
+        <h2>Built in the UAE for GCC workshops.</h2>
+        <p>Designed around the way local wardrobe workshops, carpentry showrooms, and fabricators sell, share, quote, and approve projects.</p>
+      </div>
+      <div class="container trust-grid reveal delay-1">
+        <article>
+          <div class="trust-icon">AED</div>
+          <h3>AED-ready quotations</h3>
+          <p>Present estimates, materials, accessories, and approval totals in a format clients understand.</p>
+        </article>
+        <article>
+          <div class="trust-icon">WA</div>
+          <h3>WhatsApp-first sales</h3>
+          <p>Send clean proposal links instead of scattered images, voice notes, and manual revisions.</p>
+        </article>
+        <article>
+          <div class="trust-icon">GCC</div>
+          <h3>Carpentry workflow</h3>
+          <p>Built for wardrobe workshops, carpentry showrooms, and fabricator handoffs across the GCC.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing section-padding" id="pricing">
+      <div class="container narrow center reveal">
+        <div class="eyebrow center"><span></span> Pricing</div>
+        <h2>Simple plans that grow with your workshop.</h2>
+        <p>Start with the workflow you need now, then upgrade when more teams, designs, and proposals move into Khizana.</p>
+        <div class="billing-toggle" aria-label="Billing toggle">
+          <button class="active" type="button" data-billing="monthly">Monthly</button>
+          <button type="button" data-billing="annual">Annual - save 15%</button>
+        </div>
+      </div>
+      <div class="container pricing-grid reveal delay-1">
+        <article class="price-card">
+          <span class="plan-kicker">Free</span>
+          <h3>Start Designing</h3>
+          <p>For small workshops testing the workflow.</p>
+          <div class="price"><span data-price="0">AED 0</span><small>/mo</small></div>
+          <ul>
+            <li>1 active project</li>
+            <li>Basic 3D preview</li>
+            <li>Simple proposal sharing</li>
+          </ul>
+          <a class="btn btn-soft" href="#access">Get started</a>
+        </article>
+        <article class="price-card">
+          <span class="plan-kicker">Starter</span>
+          <h3>Win Clients Faster</h3>
+          <p>For teams that need faster proposals.</p>
+          <div class="price"><span data-month="415" data-annual="352">AED 415</span><small>/mo</small></div>
+          <ul>
+            <li>Unlimited proposals</li>
+            <li>Material and colour options</li>
+            <li>WhatsApp-ready links</li>
+          </ul>
+          <a class="btn btn-soft" href="#access">Choose Starter</a>
+        </article>
+        <article class="price-card featured">
+          <div class="popular-badge">Most popular</div>
+          <span class="plan-kicker">Pro</span>
+          <h3>Run Production Faster</h3>
+          <p>For growing workshops selling more designs.</p>
+          <div class="price"><span data-month="1082" data-annual="920">AED 1,082</span><small>/mo</small></div>
+          <ul>
+            <li>Advanced 3D workflow</li>
+            <li>Automatic quotation builder</li>
+            <li>Client approval tracking</li>
+            <li>Workshop document handoff</li>
+          </ul>
+          <a class="btn btn-gold" href="#access">Get Early Access</a>
+        </article>
+        <article class="price-card">
+          <span class="plan-kicker">Enterprise</span>
+          <h3>Custom</h3>
+          <p>For larger showrooms and multi-team operations.</p>
+          <div class="price"><span>Custom</span></div>
+          <ul>
+            <li>Custom onboarding</li>
+            <li>Team permissions</li>
+            <li>Dedicated support</li>
+          </ul>
+          <a class="btn btn-soft" href="#access">Contact Sales</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ and final CTA -->
+    <section class="faq-access section-padding" id="access">
+      <div class="container faq-grid">
+        <div class="faq-copy reveal">
+          <div class="eyebrow"><span></span> Start faster</div>
+          <h2>Built for serious workshops, simple enough to start fast.</h2>
+          <p>Use Khizana to make every client presentation feel more premium, visual, and approval-ready.</p>
+        </div>
+        <div class="faq-list reveal delay-1">
+          <details open>
+            <summary>Can Khizana replace our manual design workflow?</summary>
+            <p>Yes. Khizana is built to centralize measurements, design generation, client presentations, quotations, approvals, and workshop handoff.</p>
+          </details>
+          <details>
+            <summary>Do we need a full design team to use it?</summary>
+            <p>No. The workflow is designed so showroom and workshop teams can create professional proposals faster with fewer handoffs.</p>
+          </details>
+          <details>
+            <summary>Is this made for UAE and GCC workshops?</summary>
+            <p>Yes. The product positioning, pricing direction, sharing behavior, and workflow are designed around UAE and GCC carpentry businesses.</p>
+          </details>
+          <details>
+            <summary>Can clients customize materials, colours, and interiors?</summary>
+            <p>Yes. The Smart Workflow section demonstrates the intended experience: clients can review options while the design, quotation, and proposal update live.</p>
+          </details>
+          <details>
+            <summary>Can the approved design help workshop production?</summary>
+            <p>Yes. Khizana is positioned to support workshop handoff with project details, material choices, quotation history, and production-ready notes.</p>
+          </details>
+
+        </div>
+      </div>
+
+      <div class="container final-cta reveal delay-2">
+        <div class="final-glow"></div>
+        <div class="eyebrow center gold"><span></span> Early access</div>
+        <h2>Turn your next measurement into an approved proposal.</h2>
+        <p>Design, quote, share, and get approval from one connected wardrobe workflow.</p>
+        <form class="access-form" action="#" method="post">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="workshop@email.com" required />
+          <button class="btn btn-gold" type="submit">Request Access</button>
+        </form>
+        <small>Built for wardrobe workshops, carpentry showrooms, and fabricators across the UAE and GCC.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top"><img src="assets/khizana-logo.svg" alt="Khizana" width="126" height="30" /></a>
+      <p>© 2026 Khizana. Smart design workflow for modern workshops.</p>
+      <div>
+        <a href="#workflow">Workflow</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#access">Access</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Floating WhatsApp button.
+       Replace the wa.me number with the real Khizana WhatsApp number before going live. -->
+  <a class="floating-whatsapp" href="https://wa.me/971000000000?text=Hi%20Khizana%2C%20I%20want%20to%20request%20early%20access." target="_blank" rel="noopener" aria-label="Chat with Khizana on WhatsApp">
+    <span class="wa-pulse"></span>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.02 4.01c-6.6 0-11.96 5.31-11.96 11.86 0 2.09.55 4.13 1.59 5.92L4 28l6.39-1.63a12.1 12.1 0 0 0 5.63 1.39c6.6 0 11.96-5.31 11.96-11.86S22.62 4.01 16.02 4.01Zm0 21.72c-1.78 0-3.51-.47-5.04-1.37l-.36-.21-3.79.97.99-3.63-.24-.37a9.73 9.73 0 0 1-1.49-5.25c0-5.43 4.45-9.84 9.93-9.84s9.93 4.41 9.93 9.84-4.45 9.86-9.93 9.86Zm5.45-7.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.48s1.07 2.88 1.22 3.08c.15.2 2.11 3.2 5.1 4.49.71.3 1.27.49 1.7.62.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z" />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
